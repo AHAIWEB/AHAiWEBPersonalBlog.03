@@ -15,7 +15,7 @@ interface RssItem {
   title: string; link: string; description: string; pubDate: string; image: string; source: string; category: string;
 }
 interface Post {
-  id: string; title: string; excerpt: string | null; featured_image: string | null; created_at: string;
+  id: string; title: string; excerpt: string | null; content?: string | null; featured_image: string | null; created_at: string;
   likes: number | null; post_type: string; slug: string; category_id: string | null;
   source_url: string | null; source_name: string | null; is_featured: boolean | null;
   categories?: { name: string; icon: string | null; color: string | null } | null;

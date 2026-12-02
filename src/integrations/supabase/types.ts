@@ -27,6 +27,7 @@ export type Database = {
           slug: string
           sort_order: number | null
         }
+        ComputedFields: never
         Insert: {
           color?: string | null
           created_at?: string
@@ -65,21 +66,22 @@ export type Database = {
         Row: {
           content_type: string
           created_at: string
-          data: Json
+          data: NonNullable<Json>
           date: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           content_type: string
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           date: string
           id?: string
         }
         Update: {
           content_type?: string
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           date?: string
           id?: string
         }
@@ -104,6 +106,7 @@ export type Database = {
           word: string
           word_normalized: string
         }
+        ComputedFields: never
         Insert: {
           antonyms?: string[] | null
           created_at?: string
@@ -149,6 +152,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           bn_name: string
           division_id: string
@@ -177,6 +181,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           bn_name: string
           id?: string
@@ -209,6 +214,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           category?: string | null
@@ -259,6 +265,7 @@ export type Database = {
           source_url: string | null
           year: string | null
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -291,6 +298,7 @@ export type Database = {
           sort_order: number | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           caption?: string | null
           created_at?: string
@@ -329,6 +337,7 @@ export type Database = {
           id: string
           post_id: string
         }
+        ComputedFields: never
         Insert: {
           category_id: string
           id?: string
@@ -365,6 +374,7 @@ export type Database = {
           union_id: string | null
           upazila_id: string | null
         }
+        ComputedFields: never
         Insert: {
           district_id?: string | null
           division_id?: string | null
@@ -425,6 +435,7 @@ export type Database = {
           post_id: string
           tag_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           post_id: string
@@ -473,6 +484,7 @@ export type Database = {
           user_id: string
           views: number | null
         }
+        ComputedFields: never
         Insert: {
           category_id?: string | null
           content?: string | null
@@ -544,6 +556,7 @@ export type Database = {
           website: string | null
           youtube_url: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           bio?: string | null
@@ -596,6 +609,7 @@ export type Database = {
           source_url: string | null
           text: string
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           category?: string | null
@@ -625,6 +639,7 @@ export type Database = {
           name: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -656,6 +671,7 @@ export type Database = {
           updated_at: string
           zone: string
         }
+        ComputedFields: never
         Insert: {
           config?: Json | null
           created_at?: string
@@ -687,19 +703,20 @@ export type Database = {
           key: string
           updated_at: string
           updated_by: string | null
-          value: Json
+          value: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           key: string
           updated_at?: string
           updated_by?: string | null
-          value?: Json
+          value?: NonNullable<Json>
         }
         Update: {
           key?: string
           updated_at?: string
           updated_by?: string | null
-          value?: Json
+          value?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -712,6 +729,7 @@ export type Database = {
           union_id: string | null
           upazila_id: string | null
         }
+        ComputedFields: never
         Insert: {
           district_id?: string | null
           division_id?: string | null
@@ -773,6 +791,7 @@ export type Database = {
           name: string
           slug: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -794,6 +813,7 @@ export type Database = {
           name: string
           upazila_id: string
         }
+        ComputedFields: never
         Insert: {
           bn_name: string
           id?: string
@@ -823,6 +843,7 @@ export type Database = {
           id: string
           name: string
         }
+        ComputedFields: never
         Insert: {
           bn_name: string
           district_id: string
@@ -853,6 +874,7 @@ export type Database = {
           user_id: string
           word_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -884,6 +906,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -910,7 +933,7 @@ export type Database = {
         }
         Returns: boolean
       }
-      show_limit: { Args: never; Returns: number }
+      show_limit: { Args: Record<PropertyKey, never>; Returns: number }
       show_trgm: { Args: { "": string }; Returns: string[] }
     }
     Enums: {
